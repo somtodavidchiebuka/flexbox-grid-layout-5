@@ -1,0 +1,45 @@
+.main-gallery-container {
+    margin-top: 50px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    width: 100%;
+    margin: 100px auto;
+}
+
+figure {
+    margin: 10px;
+    padding: 0px;
+    position: relative;
+}
+
+
+.gallery img{
+    padding: 0px;
+    border: 3px solid #fff;
+    box-shadow: 0px 0px 3px #ccc;
+    z-index: -1;
+    position: relative;
+    width: 100%;
+    box-sizing: border-box;
+
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+}
+
+
+@media screen and (max-width: 600px) {
+    figcaption {
+        font-size: 3vw;
+    }
+    .gallery {
+        grid-template-columns: 1fr;
+        width: 90vw;
+    }
+    .gallery img {
+        border-color: rgb(221, 155, 0);
+    }
+}
